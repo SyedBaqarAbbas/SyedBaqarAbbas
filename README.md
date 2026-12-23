@@ -60,7 +60,7 @@ Six pathfinding algorithms, the streets of Berlin, and a surprisingly satisfying
 - [shouting chickens](https://github.com/SyedBaqarAbbas/shouting-chickens): you scream, the chicken jumps.
 - [ImageTranslator](https://github.com/SyedBaqarAbbas/ImageTranslator): raw manga in, translated pages out.
 - [learning through lyrics](https://github.com/SyedBaqarAbbas/learn-through-lyrics): learning languages through music.
-- [IndexInvestmentPlanner](https://github.com/SyedBaqarAbbas/IndexInvestmentPlanner): a KSE-100 replication and rebalancing calculator.
+- [IndexInvestmentPlanner](https://github.com/SyedBaqarAbbas/IndexInvestmentPlanner): build and rebalance a KSE-100 portfolio.
 - [room indexer](https://github.com/SyedBaqarAbbas/room-indexer): I modeled my room in Blender so I could Ctrl+F my drawers.
 
 [see everything else ↗](https://github.com/SyedBaqarAbbas?tab=repositories)
