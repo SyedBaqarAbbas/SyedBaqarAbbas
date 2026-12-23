@@ -58,8 +58,8 @@ Six pathfinding algorithms, the streets of Berlin, and a surprisingly satisfying
 
 - [tv music](https://github.com/SyedBaqarAbbas/tv-music): a TV music app built for TVs.
 - [shouting chickens](https://github.com/SyedBaqarAbbas/shouting-chickens): you scream, the chicken jumps.
-- [learning through lyrics](https://github.com/SyedBaqarAbbas/learn-through-lyrics): learning languages through music.
 - [ImageTranslator](https://github.com/SyedBaqarAbbas/ImageTranslator): raw manga in, translated pages out.
+- [learning through lyrics](https://github.com/SyedBaqarAbbas/learn-through-lyrics): learning languages through music.
 - [IndexInvestmentPlanner](https://github.com/SyedBaqarAbbas/IndexInvestmentPlanner): a KSE-100 replication and rebalancing calculator.
 - [room indexer](https://github.com/SyedBaqarAbbas/room-indexer): I modeled my room in Blender so I could Ctrl+F my drawers.
 
