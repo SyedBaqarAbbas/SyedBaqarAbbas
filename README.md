@@ -46,8 +46,14 @@ A browser-based neuroevolution simulation where fish evolve neural-network survi
 
 ### also around here
 
-- [ImageTranslator](https://github.com/SyedBaqarAbbas/ImageTranslator) — raw manga in, translated pages out.
-- [IndexInvestmentPlanner](https://github.com/SyedBaqarAbbas/IndexInvestmentPlanner) — a KSE-100 replication and rebalancing calculator.
+- [tv music](https://github.com/SyedBaqarAbbas/tv-music): a TV music app built for TVs.
+- [room indexer](https://github.com/SyedBaqarAbbas/room-indexer): I modeled my room in Blender so I could Ctrl+F my drawers.
+- [shouting chickens](https://github.com/SyedBaqarAbbas/shouting-chickens): you scream, the chicken jumps.
+- [learning through lyrics](https://github.com/SyedBaqarAbbas/learn-through-lyrics): learning languages through music.
+- [ImageTranslator](https://github.com/SyedBaqarAbbas/ImageTranslator): raw manga in, translated pages out.
+- [IndexInvestmentPlanner](https://github.com/SyedBaqarAbbas/IndexInvestmentPlanner): a KSE-100 replication and rebalancing calculator.
+
+[see everything else ↗](https://github.com/SyedBaqarAbbas?tab=repositories)
 
 </details>
 
